@@ -21,7 +21,7 @@ jobs:
 
       - name: Extract Source
         run: |
-          ZIP=$(find . -maxdepth 1 -iname 'GRAVITY_V3_No_PIN*.zip' -print -quit)
+          ZIP=$(find . -maxdepth 1 -iname 'GRAVITY_V3.zip' -print -quit)
 
           if [ -z "$ZIP" ]; then
             echo "Source ZIP tidak ditemukan"
